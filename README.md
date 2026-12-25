@@ -107,3 +107,58 @@ Here Are My Few Technical Assests Languages, Libraries I know,Tools I use and My
 </table>
 <br>
  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="full">
+
+ <!--Github Profile Stats--->
+    
+<h2 align="center"><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> My GitHub Stats <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"></h2>
+<br/>
+<p align=center>
+    <img src="https://github-readme-stats-salesp07.vercel.app/api?username=Yashrajsali&count_private=true&show_icons=true&title_color=00D1FF&icon_color=00D1FF&text_color=c9d1d9&bg_color=0d1117&rank_icon=github&border_radius=20&hide_border=true"  width="48%"/>
+<img src="https://github-readme-streak-stats-salesp07.vercel.app/?user=Yashrajsali&count_private=true&border_radius=20&ring=00D1FF&stroke=c9d1d9&background=0d1117&fire=00D1FF&currStreakNum=00D1FF&sideNums=00D1FF&sideNums=00D1FF&datesside=00D1FF&Labelscurr=00D1FF&currStreakLabel=00D1FF&sideLabels=00D1FF&dates=c9d1d9&border=c9d1d9&hide_border=true"  width="48%"/>
+</p>
+
+<p align="center">
+<img width="420" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Yashrajsali&hide=HTML&langs_count=8&layout=compact&title_color=00D1FF&icon_color=00D1FF&text_color=c9d1d9&bg_color=0d1117&border_radius=15&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats&hide_border=true"width="70%"/> 
+</p>
+
+ <!----Profile Views--->
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="full">
+         
+<h2 align="center"><img src="Assest/activity.gif" height="30">My Github Commits and Insight <img src="Assest/activity.gif" height="30"></h2>
+
+<div id="header" align="center">
+  <img src="https://komarev.com/ghpvc/?username=Yashrajsali&style=for-the-badge&color=1fbfb8"/>
+</div>
+
+<p align="center">
+  <a href="https://github.com/Yashrajsali?tab=repositories&sort=stargazers">
+    <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Yashrajsali?logo=github&style=for-the-badge&color=A6F6F1&labelColor=41AEA9" >
+  <a href="https://github.com/Yashrajsali?tab=followers"><img
+src="https://img.shields.io/github/followers/Yashrajsali?logo=github&style=for-the-badge&color=A6F6F1&labelColor=41AEA9" /></a>
+</p>
+
+<h2 align="center"><img src="Assest/Follow.gif" width="50"> Connect With Me <img src="Assest/Follow.gif" width="50"></h2><br>
+  <table align="center">
+        <tr>
+            <td align="center" width="96">
+            <a href="https://www.linkedin.com/in/yashraj-sali">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWl56yp53CmDsBhJNYfEUoX0HLxEJRbuypUJkwlkaVJw&s=10" width="40" height="40"/>
+            </a>
+            <br>Linkedin
+        </td>
+            <td align="center" width="96">
+            <a href="https://twitter.com/@YashrajSali">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-KQUtAHY0_kl_WL-ZIzsy4jMvBX8SwWlSPhm0p6m1KA&s=10" width="40" height="40"/>
+            </a>
+            <br>Twitter
+        </td>
+            <td align="center" width="96">
+            <a href="mailto:ishansali9191@gmail.com">
+            <img src="https://static.vecteezy.com/system/resources/previews/022/484/508/non_2x/google-mail-gmail-icon-logo-symbol-free-png.png" width="40" height="40"/>
+            </a>
+            <br>Gmail
+        </td>
+        </tr>
+    </table>
+ <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="full">
