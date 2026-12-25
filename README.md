@@ -1,7 +1,7 @@
 
 <!--Header Image --->
 
-<p align="center" ><img src="Assest/BlueBanner.png"></p>
+<p align="center" ><img src="Assets/Banner.png"></p>
 
 <!--Welcome Prompt --->
 
