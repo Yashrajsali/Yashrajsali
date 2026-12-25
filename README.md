@@ -95,8 +95,6 @@ Here Are My Few Technical Assests Languages, Libraries I know,Tools I use and My
             <img src="https://github.com/duyu09/Duyu09/assets/92843163/ab4d451a-4cf6-454d-b434-4db314d88eef" width="40" height="40" />            
             <br>VSCode
         </td>
-    </tr>
-    <tr>
         <td align="center" width="96">
             <img src="https://github.com/duyu09/Duyu09/assets/92843163/63854b18-4f14-46f8-9504-0b260fce20bd" width="40" height="40" />
             <br>Git
